@@ -1,5 +1,4 @@
-def main():
-    print("Hello from edifice-sample!")
+from todo import main
 
 
 if __name__ == "__main__":
