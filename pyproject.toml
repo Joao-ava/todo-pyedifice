@@ -3,5 +3,8 @@ name = "edifice-sample"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
-dependencies = []
+requires-python = ">=3.12"
+dependencies = [
+    "pyedifice>=5.0.0",
+    "pyside6-essentials>=6.11.1",
+]
