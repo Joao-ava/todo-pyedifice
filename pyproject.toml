@@ -7,4 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "pyedifice>=5.0.0",
     "pyside6-essentials>=6.11.1",
+    "watchdog>=6.0.0",
 ]
